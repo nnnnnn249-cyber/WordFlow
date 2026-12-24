@@ -1,0 +1,6 @@
+english;translation;example
+loop;цикл;The loop stops after ten steps.
+variable;переменная;Store the result in a variable.
+function;функция;Call the function twice.
+database;база данных;Open the database.
+request;запрос;The server received a request.

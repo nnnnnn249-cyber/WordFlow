@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#087e75" />
+    <title>WordFlow</title>
+    <link rel="icon" href="/static/logo.svg" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/icons.js"></script>
+    <script defer src="/static/settings.js"></script>
+    <script defer src="/static/api.js"></script>
+    <script defer src="/static/examples.js"></script>
+    <script defer src="/static/views.js"></script>
+    <script defer src="/static/dialogs.js"></script>
+    <script defer src="/static/training.js"></script>
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"
+          ><img src="/static/logo.svg" alt="" width="39" height="39" />WordFlow</a
+        >
+        <nav aria-label="Основное меню"></nav>
+        <div class="actions"></div>
+      </div>
+    </header>
+    <div id="clock"></div>
+    <main class="wrap" id="main"><p>Загружаем словарь...</p></main>
+    <dialog aria-labelledby="modal-heading"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>Для тренировки включите JavaScript в браузере.</noscript>
+  </body>
+</html>

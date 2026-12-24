@@ -1,0 +1,6 @@
+journey
+travel
+mountain
+sky
+river
+forest

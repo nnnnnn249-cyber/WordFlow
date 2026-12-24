@@ -1,0 +1,562 @@
+[
+  {
+    "english":"achieve",
+    "translation":"достигать",
+    "phonetic":"\/əˈtʃiːv\/",
+    "example":"She worked hard to achieve her goal.",
+    "example_ru":"Она много работала, чтобы достичь своей цели.",
+    "level":"B1"
+  },
+  {
+    "english":"accurate",
+    "translation":"точный; правильный",
+    "phonetic":"\/ˈækjərət\/",
+    "example":"The report must contain accurate information.",
+    "example_ru":"Отчёт должен содержать точную информацию.",
+    "level":"B2"
+  },
+  {
+    "english":"allow",
+    "translation":"разрешать; позволять",
+    "phonetic":"\/əˈlaʊ\/",
+    "example":"This app allows users to save new words.",
+    "example_ru":"Это приложение позволяет пользователям сохранять новые слова.",
+    "level":"A2"
+  },
+  {
+    "english":"although",
+    "translation":"хотя; несмотря на то что",
+    "phonetic":"\/ɔːlˈðoʊ\/",
+    "example":"Although the task was difficult, she finished it.",
+    "example_ru":"Хотя задание было сложным, она закончила его.",
+    "level":"B1"
+  },
+  {
+    "english":"approach",
+    "translation":"подход; приближаться",
+    "phonetic":"\/əˈproʊtʃ\/",
+    "example":"We need a different approach to this problem.",
+    "example_ru":"Нам нужен другой подход к этой проблеме.",
+    "level":"B2"
+  },
+  {
+    "english":"avoid",
+    "translation":"избегать",
+    "phonetic":"\/əˈvɔɪd\/",
+    "example":"Try to avoid making the same mistake.",
+    "example_ru":"Постарайся не повторять одну и ту же ошибку.",
+    "level":"B1"
+  },
+  {
+    "english":"available",
+    "translation":"доступный; имеющийся",
+    "phonetic":"\/əˈveɪləbl\/",
+    "example":"The course is available online.",
+    "example_ru":"Курс доступен онлайн.",
+    "level":"A2"
+  },
+  {
+    "english":"benefit",
+    "translation":"польза; преимущество",
+    "phonetic":"\/ˈbenɪfɪt\/",
+    "example":"Regular practice has many benefits.",
+    "example_ru":"Регулярная практика приносит много пользы.",
+    "level":"B1"
+  },
+  {
+    "english":"challenge",
+    "translation":"задача; вызов; трудность",
+    "phonetic":"\/ˈtʃælɪndʒ\/",
+    "example":"Learning a new language is a challenge.",
+    "example_ru":"Изучение нового языка — это вызов.",
+    "level":"B1"
+  },
+  {
+    "english":"choice",
+    "translation":"выбор",
+    "phonetic":"\/tʃɔɪs\/",
+    "example":"You can make your own choice.",
+    "example_ru":"Ты можешь сделать собственный выбор.",
+    "level":"A2"
+  },
+  {
+    "english":"clearly",
+    "translation":"ясно; чётко",
+    "phonetic":"\/ˈklɪrli\/",
+    "example":"Please explain the idea clearly.",
+    "example_ru":"Пожалуйста, объясни идею ясно.",
+    "level":"A2"
+  },
+  {
+    "english":"consider",
+    "translation":"рассматривать; обдумывать",
+    "phonetic":"\/kənˈsɪdər\/",
+    "example":"We should consider all possible options.",
+    "example_ru":"Нам следует рассмотреть все возможные варианты.",
+    "level":"B1"
+  },
+  {
+    "english":"continue",
+    "translation":"продолжать",
+    "phonetic":"\/kənˈtɪnjuː\/",
+    "example":"You can continue the lesson tomorrow.",
+    "example_ru":"Ты можешь продолжить урок завтра.",
+    "level":"A2"
+  },
+  {
+    "english":"create",
+    "translation":"создавать",
+    "phonetic":"\/kriˈeɪt\/",
+    "example":"The program can create a new file.",
+    "example_ru":"Программа может создать новый файл.",
+    "level":"A2"
+  },
+  {
+    "english":"current",
+    "translation":"текущий; современный",
+    "phonetic":"\/ˈkɜːrənt\/",
+    "example":"Check that you are using the current version.",
+    "example_ru":"Проверь, что используешь текущую версию.",
+    "level":"B1"
+  },
+  {
+    "english":"decision",
+    "translation":"решение",
+    "phonetic":"\/dɪˈsɪʒən\/",
+    "example":"It was an important decision.",
+    "example_ru":"Это было важное решение.",
+    "level":"B1"
+  },
+  {
+    "english":"develop",
+    "translation":"разрабатывать; развивать",
+    "phonetic":"\/dɪˈveləp\/",
+    "example":"They develop software for small companies.",
+    "example_ru":"Они разрабатывают программное обеспечение для небольших компаний.",
+    "level":"B1"
+  },
+  {
+    "english":"device",
+    "translation":"устройство",
+    "phonetic":"\/dɪˈvaɪs\/",
+    "example":"Connect the device to your computer.",
+    "example_ru":"Подключи устройство к компьютеру.",
+    "level":"A2"
+  },
+  {
+    "english":"environment",
+    "translation":"окружающая среда; среда",
+    "phonetic":"\/ɪnˈvaɪrənmənt\/",
+    "example":"The development environment is ready.",
+    "example_ru":"Среда разработки готова.",
+    "level":"B1"
+  },
+  {
+    "english":"exactly",
+    "translation":"точно; именно",
+    "phonetic":"\/ɪɡˈzæktli\/",
+    "example":"That is exactly what I wanted to say.",
+    "example_ru":"Это именно то, что я хотел сказать.",
+    "level":"A2"
+  },
+  {
+    "english":"feature",
+    "translation":"функция; особенность",
+    "phonetic":"\/ˈfiːtʃər\/",
+    "example":"The new feature saves time.",
+    "example_ru":"Новая функция экономит время.",
+    "level":"B1"
+  },
+  {
+    "english":"focus",
+    "translation":"сосредоточиваться; фокус",
+    "phonetic":"\/ˈfoʊkəs\/",
+    "example":"Try to focus on one task at a time.",
+    "example_ru":"Старайся сосредоточиться на одной задаче за раз.",
+    "level":"B1"
+  },
+  {
+    "english":"improve",
+    "translation":"улучшать(ся)",
+    "phonetic":"\/ɪmˈpruːv\/",
+    "example":"Daily practice can improve your pronunciation.",
+    "example_ru":"Ежедневная практика может улучшить твоё произношение.",
+    "level":"A2"
+  },
+  {
+    "english":"include",
+    "translation":"включать; содержать",
+    "phonetic":"\/ɪnˈkluːd\/",
+    "example":"The file should include all required words.",
+    "example_ru":"Файл должен содержать все необходимые слова.",
+    "level":"A2"
+  },
+  {
+    "english":"increase",
+    "translation":"увеличивать(ся); увеличение",
+    "phonetic":"\/ɪnˈkriːs\/",
+    "example":"The number of learners continues to increase.",
+    "example_ru":"Количество учащихся продолжает увеличиваться.",
+    "level":"B1"
+  },
+  {
+    "english":"instead",
+    "translation":"вместо; вместо этого",
+    "phonetic":"\/ɪnˈsted\/",
+    "example":"Use this method instead of the old one.",
+    "example_ru":"Используй этот метод вместо старого.",
+    "level":"A2"
+  },
+  {
+    "english":"knowledge",
+    "translation":"знания",
+    "phonetic":"\/ˈnɑːlɪdʒ\/",
+    "example":"Reading helps build vocabulary and knowledge.",
+    "example_ru":"Чтение помогает расширять словарный запас и знания.",
+    "level":"B1"
+  },
+  {
+    "english":"likely",
+    "translation":"вероятный; вероятно",
+    "phonetic":"\/ˈlaɪkli\/",
+    "example":"The update will likely arrive tomorrow.",
+    "example_ru":"Обновление, вероятно, выйдет завтра.",
+    "level":"B1"
+  },
+  {
+    "english":"manage",
+    "translation":"управлять; справляться",
+    "phonetic":"\/ˈmænɪdʒ\/",
+    "example":"She can manage several tasks at once.",
+    "example_ru":"Она может справляться с несколькими задачами одновременно.",
+    "level":"B1"
+  },
+  {
+    "english":"memory",
+    "translation":"память",
+    "phonetic":"\/ˈmeməri\/",
+    "example":"Short reviews help move words into long-term memory.",
+    "example_ru":"Короткие повторения помогают перенести слова в долговременную память.",
+    "level":"A2"
+  },
+  {
+    "english":"necessary",
+    "translation":"необходимый",
+    "phonetic":"\/ˈnesəseri\/",
+    "example":"A user account is necessary to save progress.",
+    "example_ru":"Чтобы сохранять прогресс, нужна учётная запись.",
+    "level":"A2"
+  },
+  {
+    "english":"notice",
+    "translation":"замечать; уведомление",
+    "phonetic":"\/ˈnoʊtɪs\/",
+    "example":"Did you notice the new button?",
+    "example_ru":"Ты заметил новую кнопку?",
+    "level":"A2"
+  },
+  {
+    "english":"option",
+    "translation":"вариант; возможность",
+    "phonetic":"\/ˈɑːpʃən\/",
+    "example":"You can choose an option in the settings.",
+    "example_ru":"Ты можешь выбрать вариант в настройках.",
+    "level":"A2"
+  },
+  {
+    "english":"perform",
+    "translation":"выполнять; показывать результат",
+    "phonetic":"\/pərˈfɔːrm\/",
+    "example":"The application can perform this operation quickly.",
+    "example_ru":"Приложение может быстро выполнить эту операцию.",
+    "level":"B1"
+  },
+  {
+    "english":"possible",
+    "translation":"возможный",
+    "phonetic":"\/ˈpɑːsəbl\/",
+    "example":"Is it possible to export the list?",
+    "example_ru":"Можно ли экспортировать список?",
+    "level":"A2"
+  },
+  {
+    "english":"practice",
+    "translation":"практика; практиковаться",
+    "phonetic":"\/ˈpræktɪs\/",
+    "example":"You need to practice speaking every day.",
+    "example_ru":"Тебе нужно практиковать разговорную речь каждый день.",
+    "level":"A2"
+  },
+  {
+    "english":"prevent",
+    "translation":"предотвращать; не допускать",
+    "phonetic":"\/prɪˈvent\/",
+    "example":"Regular backups help prevent data loss.",
+    "example_ru":"Регулярное резервное копирование помогает предотвратить потерю данных.",
+    "level":"B1"
+  },
+  {
+    "english":"provide",
+    "translation":"предоставлять; обеспечивать",
+    "phonetic":"\/prəˈvaɪd\/",
+    "example":"The service provides a translation.",
+    "example_ru":"Сервис предоставляет перевод.",
+    "level":"B1"
+  },
+  {
+    "english":"purpose",
+    "translation":"цель; назначение",
+    "phonetic":"\/ˈpɜːrpəs\/",
+    "example":"The main purpose of the project is learning.",
+    "example_ru":"Главная цель проекта — обучение.",
+    "level":"B1"
+  },
+  {
+    "english":"quickly",
+    "translation":"быстро",
+    "phonetic":"\/ˈkwɪkli\/",
+    "example":"The file was processed quickly.",
+    "example_ru":"Файл был обработан быстро.",
+    "level":"A2"
+  },
+  {
+    "english":"receive",
+    "translation":"получать",
+    "phonetic":"\/rɪˈsiːv\/",
+    "example":"You will receive a message after import.",
+    "example_ru":"После импорта ты получишь сообщение.",
+    "level":"A2"
+  },
+  {
+    "english":"reduce",
+    "translation":"сокращать; уменьшать",
+    "phonetic":"\/rɪˈduːs\/",
+    "example":"The new process can reduce errors.",
+    "example_ru":"Новый процесс может сократить количество ошибок.",
+    "level":"B1"
+  },
+  {
+    "english":"remain",
+    "translation":"оставаться",
+    "phonetic":"\/rɪˈmeɪn\/",
+    "example":"Some words remain difficult for a long time.",
+    "example_ru":"Некоторые слова долго остаются сложными.",
+    "level":"B1"
+  },
+  {
+    "english":"require",
+    "translation":"требовать; нуждаться",
+    "phonetic":"\/rɪˈkwaɪər\/",
+    "example":"This task does not require an internet connection.",
+    "example_ru":"Для этой задачи не требуется подключение к интернету.",
+    "level":"B1"
+  },
+  {
+    "english":"review",
+    "translation":"повторять; проверка; обзор",
+    "phonetic":"\/rɪˈvjuː\/",
+    "example":"Review difficult words more often.",
+    "example_ru":"Повторяй сложные слова чаще.",
+    "level":"B1"
+  },
+  {
+    "english":"schedule",
+    "translation":"расписание; планировать",
+    "phonetic":"\/ˈskedʒuːl\/",
+    "example":"The app creates a review schedule.",
+    "example_ru":"Приложение создаёт расписание повторений.",
+    "level":"B1"
+  },
+  {
+    "english":"share",
+    "translation":"делиться; общий",
+    "phonetic":"\/ʃer\/",
+    "example":"You can share your word list with a friend.",
+    "example_ru":"Ты можешь поделиться списком слов с другом.",
+    "level":"A2"
+  },
+  {
+    "english":"similar",
+    "translation":"похожий; сходный",
+    "phonetic":"\/ˈsɪmələr\/",
+    "example":"These two words have similar meanings.",
+    "example_ru":"Эти два слова имеют похожие значения.",
+    "level":"A2"
+  },
+  {
+    "english":"solution",
+    "translation":"решение; способ решения",
+    "phonetic":"\/səˈluːʃən\/",
+    "example":"We found a simple solution to the problem.",
+    "example_ru":"Мы нашли простое решение проблемы.",
+    "level":"B1"
+  },
+  {
+    "english":"source",
+    "translation":"источник; исходный",
+    "phonetic":"\/sɔːrs\/",
+    "example":"The application stores the source of each imported word.",
+    "example_ru":"Приложение сохраняет источник каждого импортированного слова.",
+    "level":"B1"
+  },
+  {
+    "english":"support",
+    "translation":"поддерживать; поддержка",
+    "phonetic":"\/səˈpɔːrt\/",
+    "example":"The browser supports audio playback.",
+    "example_ru":"Браузер поддерживает воспроизведение аудио.",
+    "level":"B1"
+  },
+  {
+    "english":"throughout",
+    "translation":"на протяжении; повсюду",
+    "phonetic":"\/θruːˈaʊt\/",
+    "example":"She practised throughout the week.",
+    "example_ru":"Она практиковалась на протяжении всей недели.",
+    "level":"B2"
+  },
+  {
+    "english":"tool",
+    "translation":"инструмент; средство",
+    "phonetic":"\/tuːl\/",
+    "example":"A dictionary is a useful learning tool.",
+    "example_ru":"Словарь — полезный инструмент для обучения.",
+    "level":"A2"
+  },
+  {
+    "english":"track",
+    "translation":"отслеживать; дорожка",
+    "phonetic":"\/træk\/",
+    "example":"The dashboard tracks learning progress.",
+    "example_ru":"Панель отслеживает прогресс обучения.",
+    "level":"B1"
+  },
+  {
+    "english":"update",
+    "translation":"обновлять; обновление",
+    "phonetic":"\/ˌʌpˈdeɪt\/",
+    "example":"Update your word list after each lesson.",
+    "example_ru":"Обновляй свой список слов после каждого урока.",
+    "level":"A2"
+  },
+  {
+    "english":"useful",
+    "translation":"полезный",
+    "phonetic":"\/ˈjuːsfəl\/",
+    "example":"Examples make new words more useful.",
+    "example_ru":"Примеры делают новые слова более полезными.",
+    "level":"A2"
+  },
+  {
+    "english":"usually",
+    "translation":"обычно",
+    "phonetic":"\/ˈjuːʒuəli\/",
+    "example":"I usually review words in the evening.",
+    "example_ru":"Обычно я повторяю слова вечером.",
+    "level":"A2"
+  },
+  {
+    "english":"value",
+    "translation":"ценность; значение",
+    "phonetic":"\/ˈvæljuː\/",
+    "example":"The value of a word depends on its context.",
+    "example_ru":"Значение слова зависит от его контекста.",
+    "level":"B1"
+  },
+  {
+    "english":"variety",
+    "translation":"разнообразие; разновидность",
+    "phonetic":"\/vəˈraɪəti\/",
+    "example":"A variety of exercises keeps learning interesting.",
+    "example_ru":"Разнообразие упражнений делает обучение интересным.",
+    "level":"B2"
+  },
+  {
+    "english":"whole",
+    "translation":"весь; целый",
+    "phonetic":"\/hoʊl\/",
+    "example":"Read the whole sentence before translating.",
+    "example_ru":"Прочитай всё предложение перед переводом.",
+    "level":"A2"
+  },
+  {
+    "english":"within",
+    "translation":"в пределах; внутри",
+    "phonetic":"\/wɪˈðɪn\/",
+    "example":"The user should finish the task within ten minutes.",
+    "example_ru":"Пользователь должен закончить задание в течение десяти минут.",
+    "level":"B1"
+  },
+  {
+    "english":"accurately",
+    "translation":"точно; без ошибок",
+    "phonetic":"\/ˈækjərətli\/",
+    "example":"The system should count answers accurately.",
+    "example_ru":"Система должна точно подсчитывать ответы.",
+    "level":"B2"
+  },
+  {
+    "english":"attempt",
+    "translation":"попытка; пытаться",
+    "phonetic":"\/əˈtempt\/",
+    "example":"Each attempt is saved in the history.",
+    "example_ru":"Каждая попытка сохраняется в истории.",
+    "level":"B1"
+  },
+  {
+    "english":"confidence",
+    "translation":"уверенность",
+    "phonetic":"\/ˈkɑːnfɪdəns\/",
+    "example":"Speaking practice can build confidence.",
+    "example_ru":"Разговорная практика помогает обрести уверенность.",
+    "level":"B1"
+  },
+  {
+    "english":"efficient",
+    "translation":"эффективный; рациональный",
+    "phonetic":"\/ɪˈfɪʃənt\/",
+    "example":"Spaced repetition is an efficient way to review vocabulary.",
+    "example_ru":"Интервальное повторение — эффективный способ повторять лексику.",
+    "level":"B2"
+  },
+  {
+    "english":"feedback",
+    "translation":"обратная связь; отзыв",
+    "phonetic":"\/ˈfiːdbæk\/",
+    "example":"Immediate feedback helps learners correct mistakes.",
+    "example_ru":"Мгновенная обратная связь помогает учащимся исправлять ошибки.",
+    "level":"B1"
+  },
+  {
+    "english":"progress",
+    "translation":"прогресс; продвигаться",
+    "phonetic":"\/ˈprɑːɡres\/",
+    "example":"The dashboard shows your progress.",
+    "example_ru":"Панель показывает твой прогресс.",
+    "level":"A2"
+  },
+  {
+    "english":"recognize",
+    "translation":"узнавать; распознавать",
+    "phonetic":"\/ˈrekəɡnaɪz\/",
+    "example":"It is easier to recognize a word than to remember it.",
+    "example_ru":"Узнать слово легче, чем вспомнить его.",
+    "level":"B1"
+  },
+  {
+    "english":"reliable",
+    "translation":"надёжный",
+    "phonetic":"\/rɪˈlaɪəbl\/",
+    "example":"We need a reliable way to save audio files.",
+    "example_ru":"Нам нужен надёжный способ сохранять аудиофайлы.",
+    "level":"B2"
+  },
+    {
+    "english":"bridge",
+    "translation":"мост",
+    "phonetic":"/brɪdʒ/",
+    "example":"We walked across the bridge.",
+    "example_ru":"Мы прошли по мосту.",
+    "level":"A2"
+  }
+]
